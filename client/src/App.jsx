@@ -117,7 +117,7 @@ function App() {
     <div className="app">
       <h1>FIND YOUR GYM</h1>
       <p className="subtitle">
-        DISCOVER TOP GYMS NEAR YOU
+        Kindly Allow Time For Location Pulling
       </p>
 
       <div className="search-bar">
